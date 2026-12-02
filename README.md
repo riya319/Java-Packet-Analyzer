@@ -24,23 +24,29 @@ A Java-based network packet analyzer that reads PCAP files, parses network packe
 ## Project Structure
 
 ```text
-src/
-├── main/
-│   └── java/com/packetanalyzer/
-│       ├── Main.java
-│       ├── Analyzer.java
-│       ├── PacketInfo.java
-│       ├── PacketParser.java
-│       ├── PcapReader.java
-│       ├── Classifier.java
-│       ├── Extractors.java
-│       ├── SuspiciousDetector.java
-│       └── CsvReportWriter.java
+Java-Packet-Analyzer/
 │
-└── test/
-    └── java/com/packetanalyzer/
-        ├── SuspiciousDetectorTest.java
-        └── CsvReportWriterTest.java
+├── src/
+│   ├── main/
+│   │   └── java/com/packetanalyzer/
+│   │       ├── Main.java
+│   │       ├── Analyzer.java
+│   │       ├── PacketInfo.java
+│   │       ├── PacketParser.java
+│   │       ├── PcapReader.java
+│   │       ├── Classifier.java
+│   │       ├── Extractors.java
+│   │       ├── SuspiciousDetector.java
+│   │       └── CsvReportWriter.java
+│   │
+│   └── test/
+│       └── java/com/packetanalyzer/
+│           ├── SuspiciousDetectorTest.java
+│           └── CsvReportWriterTest.java
+│
+├── test-captures/
+│   └── test_dpi.pcap
+│
 ├── pom.xml
 ├── README.md
 └── .gitignore
